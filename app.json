@@ -1,0 +1,7 @@
+{
+  "expo": {
+    "name": "clerkauthapp",
+    "slug": "clerkauthapp",
+    "platforms": ["web"]
+  }
+}
